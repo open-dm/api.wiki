@@ -1,0 +1,1 @@
+OpenDM is provided under the [MIT License](https://github.com/open-dm/api/blob/master/LICENSE.md)
